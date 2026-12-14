@@ -11,6 +11,11 @@
 
 ## Перенесені уточнення
 
+У v1.0.8 адаптовано редакторські уточнення `humanizer-ru` v3.33 з
+[коміту a691ed28](https://github.com/ilyautov/humanizer-ru/commit/a691ed28899e12c126280c0c436b5550c9f7f70c).
+Переглянуто зміни до [коміту 193f4b84](https://github.com/ilyautov/humanizer-ru/commit/193f4b845e58effe56418da468b73a9e682ad240)
+включно (v3.34).
+
 У v1.0.7 адаптовано перевірку того, чи адресатові зрозуміле прохання,
 а також умови й строк, якщо їх задано.
 [Коміт 73741336 у `humanizer-ru`](https://github.com/ilyautov/humanizer-ru/commit/737413363841b8b95058d051e0ffac2e01e6c0fd).
