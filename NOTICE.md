@@ -11,6 +11,15 @@
 
 ## Перенесені уточнення
 
+У v1.0.9 адаптовано редакторські уточнення `humanizer-ru` щодо
+[планів](https://github.com/ilyautov/humanizer-ru/commit/21401843db2a816e63133ebb61a86dc1c9be7c69067),
+[умов](https://github.com/ilyautov/humanizer-ru/commit/215b65aad103756324a105922332b88a2fcc0063d0c)
+і збереження обох змістовних частин у протиставленнях
+([216f8f97](https://github.com/ilyautov/humanizer-ru/commit/216f8f97a32bcb5ba926114c08aca0f03444b4bfae3),
+[217bf33e](https://github.com/ilyautov/humanizer-ru/commit/217bf33e0d9abc307bfae54abf1fd65074a5f78b722)).
+Переглянуто зміни до [коміту 6c9825db](https://github.com/ilyautov/humanizer-ru/commit/6c9825dbfa26b2831cc8aa1dd8bdd1473bc984c6)
+включно.
+
 У v1.0.8 адаптовано редакторські уточнення `humanizer-ru` v3.33 з
 [коміту a691ed28](https://github.com/ilyautov/humanizer-ru/commit/a691ed28899e12c126280c0c436b5550c9f7f70c).
 Переглянуто зміни до [коміту 193f4b84](https://github.com/ilyautov/humanizer-ru/commit/193f4b845e58effe56418da468b73a9e682ad240)
